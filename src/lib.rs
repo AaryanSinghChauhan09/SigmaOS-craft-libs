@@ -15,8 +15,12 @@ pub struct Color {
 }
 
 impl Color {
-    pub fn rgb(r: f32, g: f32, b: f32) -> Self { Self { r, g, b, a: 1.0 } }
-    pub fn rgba(r: f32, g: f32, b: f32, a: f32) -> Self { Self { r, g, b, a } }
+    pub fn rgb(r: f32, g: f32, b: f32) -> Self {
+        Self { r, g, b, a: 1.0 }
+    }
+    pub fn rgba(r: f32, g: f32, b: f32, a: f32) -> Self {
+        Self { r, g, b, a }
+    }
 }
 
 /// 2D point.
@@ -27,7 +31,9 @@ pub struct Point {
 }
 
 impl Point {
-    pub fn new(x: f32, y: f32) -> Self { Self { x, y } }
+    pub fn new(x: f32, y: f32) -> Self {
+        Self { x, y }
+    }
 }
 
 /// 2D size.
@@ -38,7 +44,9 @@ pub struct Size {
 }
 
 impl Size {
-    pub fn new(width: f32, height: f32) -> Self { Self { width, height } }
+    pub fn new(width: f32, height: f32) -> Self {
+        Self { width, height }
+    }
 }
 
 /// Rectangle.
@@ -51,10 +59,19 @@ pub struct Rect {
 }
 
 impl Rect {
-    pub fn new(x: f32, y: f32, width: f32, height: f32) -> Self { Self { x, y, width, height } }
+    pub fn new(x: f32, y: f32, width: f32, height: f32) -> Self {
+        Self {
+            x,
+            y,
+            width,
+            height,
+        }
+    }
     pub fn contains(&self, point: Point) -> bool {
-        point.x >= self.x && point.x <= self.x + self.width &&
-        point.y >= self.y && point.y <= self.y + self.height
+        point.x >= self.x
+            && point.x <= self.x + self.width
+            && point.y >= self.y
+            && point.y <= self.y + self.height
     }
 }
 
@@ -66,7 +83,12 @@ pub struct FontRef {
 }
 
 impl FontRef {
-    pub fn new(family: impl Into<String>, weight: u16) -> Self { Self { family: family.into(), weight } }
+    pub fn new(family: impl Into<String>, weight: u16) -> Self {
+        Self {
+            family: family.into(),
+            weight,
+        }
+    }
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -93,10 +115,18 @@ pub struct Utils;
 
 impl Utils {
     pub fn clamp(value: f32, min: f32, max: f32) -> f32 {
-        if value < min { min } else if value > max { max } else { value }
+        if value < min {
+            min
+        } else if value > max {
+            max
+        } else {
+            value
+        }
     }
 
-    pub fn lerp(a: f32, b: f32, t: f32) -> f32 { a + (b - a) * t }
+    pub fn lerp(a: f32, b: f32, t: f32) -> f32 {
+        a + (b - a) * t
+    }
 }
 
 #[cfg(test)]
