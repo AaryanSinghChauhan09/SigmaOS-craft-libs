@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-libs-maintenance
-description: Maintain SigmaOS-craft-libs (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-craft-libs (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-craft-libs Maintenance & Parity Skill
