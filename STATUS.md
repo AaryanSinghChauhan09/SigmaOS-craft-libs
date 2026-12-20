@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** > CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-craft-libs` · Version `0.1.0` · Kind `creative_suite` · Category `Office`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
