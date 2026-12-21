@@ -1,6 +1,6 @@
 # SigmaOS-craft-libs Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+> CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem
 
 ## Component contract
 

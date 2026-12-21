@@ -1,10 +1,10 @@
 # SigmaOS-craft-libs
 
-No GitHub description is set; component scope remains unclassified
+> CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem
 
 ## Overview
 
-`SigmaOS-craft-libs` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-craft-libs` — > CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
