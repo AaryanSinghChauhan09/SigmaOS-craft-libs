@@ -6,6 +6,10 @@
 - **Tests:** none detected
 - **Provides:** `color-management`, `font-loader`, `codecs`
 
+## Status
+
+**alias**
+
 ## Next milestone
 
 Verification test suite
