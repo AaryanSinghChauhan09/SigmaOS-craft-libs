@@ -1,10 +1,10 @@
 # SigmaOS-craft-libs
 
-> CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem
+Shared creative libraries for SigmaOS — color management, ICC profiles, font loading, codec abstractions
 
 ## Overview
 
-`SigmaOS-craft-libs` — > CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem. It follows the fleet-wide
+`SigmaOS-craft-libs` — Shared creative libraries for SigmaOS — color management, ICC profiles, font loading, codec abstractions. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

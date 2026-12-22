@@ -1,6 +1,6 @@
 # SigmaOS-craft-libs
 
-- **Description:** > CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem
+- **Description:** Shared creative libraries for SigmaOS — color management, ICC profiles, font loading, codec abstractions
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~167 non-empty LOC
 - **Tests:** none detected

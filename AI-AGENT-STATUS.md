@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-craft-libs
-- **Description:** > CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem
+- **Description:** Shared creative libraries for SigmaOS — color management, ICC profiles, font loading, codec abstractions
 - **Implementation:** Rust — 1 source file(s), ~167 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1

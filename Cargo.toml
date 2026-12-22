@@ -3,7 +3,7 @@ name = "sigmaos_craft_libs"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Shared creative libraries for SigmaOS — color management, ICC profiles, font loading, and codec abstractions"
+description = "Shared creative libraries for SigmaOS — color management, ICC profiles, font loading, codec abstractions"
 
 [lib]
 name = "sigmaos_craft_libs"

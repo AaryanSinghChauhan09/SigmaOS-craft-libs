@@ -3,7 +3,7 @@ name = "SigmaOS-craft-libs"
 tier = 5
 stability = "beta"
 language = "rust"
-description = "> CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem"
+description = "Shared creative libraries for SigmaOS — color management, ICC profiles, font loading, codec abstractions"
 upstream = []
 
 [contract]
