@@ -4,7 +4,7 @@
 
 ## Component contract
 
-- **Provides:** color-management, font-loader, codecs
+- **Provides:** `color-management`, `font-loader`, `codecs`
 - **Maturity:** Implemented
 - **Language:** rust
 
