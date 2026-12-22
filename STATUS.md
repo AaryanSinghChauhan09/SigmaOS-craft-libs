@@ -18,7 +18,7 @@
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
-- **Provides:** `color-management`, `font-loader`, `codecs`
+- **Provides:** color-management, font-loader, codecs
 - **Consolidation / Suite Status:** Consolidated into suite `craft` (`SigmaOS-craft-core`)
 - **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
 - **GitHub Wiki Staging (`wiki/`):** Present (WARNING: contains unreplaced `$comp` placeholder)
