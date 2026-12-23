@@ -3,7 +3,7 @@
 - **Description:** Shared creative libraries for SigmaOS — color management, ICC profiles, font loading, codec abstractions
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~167 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `color-management`, `font-loader`, `codecs`
 
 ## Status
